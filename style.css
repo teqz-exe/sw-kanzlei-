@@ -196,3 +196,11 @@ footer a:hover{color:var(--cream)}
 .profile .members li{border:1px solid var(--line);background:#fff;border-radius:30px;padding:6px 14px;font-size:.88rem;color:var(--ink)}
 .profile .members li:before{display:none}
 .profile .quote{margin:22px 0 6px}
+
+/* Nur Handy-Version */
+@media (max-width:560px){
+  .facts{display:none}
+  .portrait .contact-card{display:none}
+  .profile .desc{display:none}
+  .house{aspect-ratio:4/3;object-position:50% 60%}
+}
