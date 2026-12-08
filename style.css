@@ -110,7 +110,7 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px}
 dt{color:var(--ink);font-weight:600}
 .card a{text-decoration:none;border-bottom:1px solid var(--gold)}
 .todo{background:var(--cream);color:#6b4a0e;padding:0 6px;border-radius:3px;font-size:.9em}
-.house{margin-top:24px;border-radius:6px;aspect-ratio:2/1;object-fit:cover;object-position:50% 62%;width:100%}
+.house{margin-top:24px;border-radius:6px;aspect-ratio:2/1;object-fit:cover;object-position:50% 58%;width:100%}
 
 /* ---------- Profilseiten ---------- */
 .profile{background:linear-gradient(to bottom,#fff 0 140px,var(--cream-soft) 140px)}
