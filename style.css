@@ -225,3 +225,14 @@ footer a:hover{color:var(--cream)}
 }
 @media (max-width:560px){ .reach-links a{font-size:min(.74rem,3.3vw);padding:8px 10px} }
 @media (max-width:359px){ .reach-links svg{display:none} }
+
+/* Rechtsgebiete: Handy als Stichpunkte */
+.m-only{display:none}
+@media (max-width:560px){
+  .area .d-only{display:none!important}
+  .area .m-only{display:block}
+  .area .for{font-size:.8rem;font-weight:600;color:var(--gold-deep);letter-spacing:.02em;margin:0 0 8px;flex:none}
+  .area .m-only .for:not(:first-child){margin-top:14px}
+  .area ul.pts{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+  .area ul.pts li{font-size:.85rem;background:var(--cream-soft);border:1px solid var(--line);border-radius:999px;padding:5px 12px;color:var(--ink)}
+}
