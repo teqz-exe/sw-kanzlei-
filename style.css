@@ -209,3 +209,7 @@ footer a:hover{color:var(--cream)}
 .switch{margin-top:18px;display:grid;grid-template-columns:1fr 1fr;background:var(--cream-soft);border:1px solid var(--line);border-radius:999px;padding:3px}
 .switch button{font:inherit;font-size:.8rem;border:0;background:none;color:var(--muted);padding:8px 6px;border-radius:999px;cursor:pointer;transition:background .2s,color .2s}
 .switch button[aria-selected="true"]{background:var(--gold);color:var(--ink);box-shadow:0 2px 6px rgba(168,105,11,.18)}
+@media (max-width:560px){
+  .flow{display:flex;flex-direction:column}
+  .flow > #kanzlei{order:1}
+}
