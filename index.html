@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow"><!-- TESTPHASE: vor Livegang entfernen -->
 <title>Sauerwald + Heyn Rechtsanwälte · Gotha</title>
-<meta name="description" content="Sauerwald + Heyn Rechtsanwälte in Gotha – Immobilienrecht, Arbeitsrecht, Verkehrsrecht und Strafrecht. Fachanwalt für Arbeitsrecht, Fachanwältin für Miet- und Wohnungseigentumsrecht. Seit 2002 in Gotha.">
+<meta name="description" content="Sauerwald + Heyn Rechtsanwälte in Gotha – Immobilienrecht, Arbeitsrecht und Verkehrsrecht. Fachanwalt für Arbeitsrecht, Fachanwältin für Miet- und Wohnungseigentumsrecht. Seit 2002 in Gotha.">
 <link rel="icon" href="img/logo.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/marcellus.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
@@ -45,7 +45,7 @@
 <section id="rechtsgebiete"><div class="wrap center">
   <p class="eyebrow">Rechtsgebiete</p>
   <h2>Wobei wir Ihnen helfen</h2>
-  <p class="lead">Vier Schwerpunkte, in denen wir seit vielen Jahren zu Hause sind.</p>
+  <p class="lead">Drei Schwerpunkte, in denen wir seit vielen Jahren zu Hause sind.</p>
   <div class="areas" style="text-align:left">
     <div class="area"><span class="no">01</span><h3>Immobilienrecht</h3>
       <p>Miete, Wohnungseigentum und Betriebskosten – mit Schwerpunkt auf der Vertretung von Vermietern und Hausverwaltungen.</p>
@@ -55,8 +55,6 @@
       <span class="tag">Fachanwalt für Arbeitsrecht</span></div>
     <div class="area"><span class="no">03</span><h3>Verkehrsrecht</h3>
       <p>Unfallregulierung, Bußgeld, Fahrverbot und Führerschein.</p></div>
-    <div class="area"><span class="no">04</span><h3>Strafrecht</h3>
-      <p>Verteidigung im Ermittlungs- und Strafverfahren – diskret und entschlossen.</p></div>
   </div>
 </div></section>
 
@@ -102,7 +100,7 @@
       <dl>
         <dt>Telefon</dt><dd><a href="tel:+493621700777">03621 – 70 07 77</a></dd>
         <dt>Telefax</dt><dd><span class="todo">folgt</span></dd>
-        <dt>E-Mail</dt><dd><span class="todo">folgt</span></dd>
+        <dt>E-Mail</dt><dd><a href="mailto:info@sauerwald-heyn.de">info@sauerwald-heyn.de</a></dd>
       </dl></div>
     <div class="card"><h3>Öffnungszeiten</h3>
       <dl>
@@ -111,7 +109,24 @@
       </dl>
       <p style="margin-top:10px">Termine gerne nach Vereinbarung.</p></div>
   </div>
-  <img class="house" src="img/kanzlei-aussen.jpg" alt="Kanzleischild Sauerwald + Heyn an der Schöne Allee 8 in Gotha" width="1600" height="1066">
+  <div class="form-row">
+    <form class="card mailform" id="kontaktformular">
+      <h3>Schreiben Sie uns</h3>
+      <p class="hint">Ihre Nachricht geht an <a href="mailto:info@sauerwald-heyn.de">info@sauerwald-heyn.de</a>. Wir melden uns schnellstmöglich bei Ihnen.</p>
+      <div class="two">
+        <label>Name<input name="name" required autocomplete="name"></label>
+        <label>Telefon<input name="telefon" type="tel" autocomplete="tel"></label>
+      </div>
+      <label>E-Mail<input name="email" type="email" required autocomplete="email"></label>
+      <label>Rechtsgebiet
+        <select name="gebiet"><option>Bitte wählen</option><option>Immobilienrecht</option><option>Arbeitsrecht</option><option>Verkehrsrecht</option><option>Sonstiges</option></select>
+      </label>
+      <label>Ihr Anliegen<textarea name="nachricht" rows="5" required></textarea></label>
+      <p class="note">Bitte senden Sie keine vertraulichen Unterlagen per Formular. Fristen wahren wir nur nach ausdrücklicher Bestätigung.</p>
+      <button class="btn" type="submit">Nachricht senden</button>
+    </form>
+    <img class="house" src="img/kanzlei-aussen.jpg" alt="Kanzleischild Sauerwald + Heyn an der Schöne Allee 8 in Gotha" width="1600" height="1066">
+  </div>
 </div></section>
 
 <footer>
@@ -122,5 +137,14 @@
   </div>
 </footer>
 
+<script>
+/* Öffnet das E-Mail-Programm mit vorausgefüllter Nachricht an info@sauerwald-heyn.de */
+document.getElementById('kontaktformular').addEventListener('submit',function(e){
+  e.preventDefault();var f=this.elements;
+  var g=f.gebiet.value==='Bitte wählen'?'':' – '+f.gebiet.value;
+  var body='Name: '+f.name.value+'\nTelefon: '+f.telefon.value+'\nE-Mail: '+f.email.value+'\n\n'+f.nachricht.value;
+  location.href='mailto:info@sauerwald-heyn.de?subject='+encodeURIComponent('Anfrage über die Website'+g)+'&body='+encodeURIComponent(body);
+});
+</script>
 </body>
 </html>
