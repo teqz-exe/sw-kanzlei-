@@ -213,3 +213,6 @@ footer a:hover{color:var(--cream)}
   .flow{display:flex;flex-direction:column}
   .flow > #kanzlei{order:1}
 }
+.reach{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+.reach a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--gold);white-space:nowrap}
+@media (max-width:560px){ .reach .sep{display:block;height:6px;overflow:hidden;color:transparent} }
