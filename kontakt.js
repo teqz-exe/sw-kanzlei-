@@ -29,3 +29,14 @@ document.querySelectorAll('.switch').forEach(sw=>{
     card.querySelectorAll('.vk').forEach(p=>p.hidden=p.dataset.p!==b.dataset.p);
   });
 });
+
+// Seite beim Öffnen immer oben starten (nicht an gespeicherter Position/Anker)
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+(function(){
+  var intern = document.referrer && document.referrer.indexOf(location.origin) === 0;
+  if (location.hash && !intern) {
+    history.replaceState(null, '', location.pathname + location.search);
+  }
+  if (!location.hash) window.scrollTo(0, 0);
+  window.addEventListener('pageshow', function(e){ if (e.persisted && !intern) window.scrollTo(0, 0); });
+})();
