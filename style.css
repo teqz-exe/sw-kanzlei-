@@ -110,7 +110,7 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px}
 dt{color:var(--ink);font-weight:600}
 .card a{text-decoration:none;border-bottom:1px solid var(--gold)}
 .todo{background:var(--cream);color:#6b4a0e;padding:0 6px;border-radius:3px;font-size:.9em}
-.house{border-radius:6px;object-fit:cover;object-position:55% 50%;width:100%;height:100%}
+.house{margin-top:24px;border-radius:6px;aspect-ratio:21/7;object-fit:cover;width:100%}
 
 /* ---------- Profilseiten ---------- */
 .profile{background:linear-gradient(to bottom,#fff 0 140px,var(--cream-soft) 140px)}
@@ -162,14 +162,3 @@ footer a:hover{color:var(--cream)}
 .contact-card .hint{font-size:.9rem;margin:16px 0 18px;color:var(--muted)}
 .profile .portrait img.mood{margin-top:28px;border-radius:6px;aspect-ratio:2/1;object-fit:cover;width:100%;box-shadow:none}
 
-/* Kontaktformular */
-.form-row{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;margin-top:24px}
-.mailform{display:grid;gap:14px}
-.mailform .hint{margin:-4px 0 4px}
-.mailform .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.mailform label{display:grid;gap:6px;font-weight:600;font-size:.9rem;color:var(--ink)}
-.mailform input,.mailform select,.mailform textarea{font:inherit;font-weight:normal;color:var(--ink);border:1.5px solid var(--line);border-radius:4px;padding:11px 12px;background:var(--cream-soft);width:100%}
-.mailform input:focus,.mailform select:focus,.mailform textarea:focus{outline:none;border-color:var(--gold);background:#fff}
-.mailform .note{font-size:.8rem;color:var(--muted)}
-.mailform .btn{justify-self:start;border:0;cursor:pointer}
-@media (max-width:900px){.form-row,.mailform .two{grid-template-columns:1fr}.house{aspect-ratio:3/2;height:auto}}
