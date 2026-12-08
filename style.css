@@ -67,7 +67,7 @@ h2{font-size:clamp(1.8rem,3.4vw,2.5rem);line-height:1.2;margin-bottom:22px}
 .facts div{padding:22px 26px;border-right:1px solid var(--line)}
 .facts div:last-child{border:0}
 .facts b{display:block;font-family:var(--serif);font-weight:normal;font-size:1.6rem;color:var(--gold-deep);line-height:1.2}
-.facts span{color:var(--muted);font-size:.9rem}
+.facts span{color:var(--muted);font-size:.9rem;display:block;line-height:1.6}
 .hero-photo + section{background:var(--cream);padding-top:80px}
 
 /* ---------- Rechtsgebiete ---------- */
