@@ -1,6 +1,6 @@
 /* "Termin vereinbaren": Auswahlfenster mit Anrufen / E-Mail (wie ein Aktionsmenü) */
 (function(){
-  var TEL='+493621700777', TEL_TXT='03621 – 70 07 77', MAIL='info@sauerwald-heyn.de';
+  var TEL='+493621700444', TEL_TXT='03621 – 70 04 44', MAIL='info@sauerwald-heyn.de';
   var d=document.createElement('dialog');
   d.className='sheet';
   d.innerHTML=
