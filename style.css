@@ -218,3 +218,10 @@ footer a:hover{color:var(--cream)}
 .reach-links a{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;background:var(--gold);color:var(--ink);text-decoration:none;font-size:.9rem;font-weight:600;white-space:nowrap;box-shadow:0 2px 8px rgba(168,105,11,.15)}
 .reach-links a:nth-child(2){background:#fff;border:1px solid var(--line);box-shadow:none}
 .reach-links svg{width:15px;height:15px;fill:currentColor;flex:none}
+@media (max-width:560px){
+  .reach-links{display:grid;grid-template-columns:auto 1fr;gap:8px}
+  .reach-links a{font-size:.74rem;padding:8px 11px;gap:6px;justify-content:center}
+  .reach-links svg{width:13px;height:13px}
+}
+@media (max-width:560px){ .reach-links a{font-size:min(.74rem,3.3vw);padding:8px 10px} }
+@media (max-width:359px){ .reach-links svg{display:none} }
