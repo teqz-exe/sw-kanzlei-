@@ -19,3 +19,13 @@
     });
   });
 })();
+
+// Schalter Verkehrsrecht: Heyn-Kühn / Sauerwald
+document.querySelectorAll('.switch').forEach(sw=>{
+  const card=sw.closest('.area');
+  sw.addEventListener('click',e=>{
+    const b=e.target.closest('button'); if(!b) return;
+    sw.querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x===b));
+    card.querySelectorAll('.vk').forEach(p=>p.hidden=p.dataset.p!==b.dataset.p);
+  });
+});

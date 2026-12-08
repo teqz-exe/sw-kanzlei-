@@ -8,7 +8,7 @@
 <meta name="description" content="Sauerwald + Heyn Rechtsanwälte in Gotha – Immobilienrecht, Arbeitsrecht und Verkehrsrecht. Fachanwalt für Miet- und Wohnungseigentumsrecht, Fachanwältin für Arbeitsrecht. In Gotha seit 2002.">
 <link rel="icon" href="img/logo.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/marcellus.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 
@@ -54,7 +54,12 @@
       <p>Kündigung, Abfindung, Arbeitsvertrag und Zeugnis – für Arbeitnehmer und Arbeitgeber.</p>
       <span class="tag">Fachanwältin für Arbeitsrecht</span></div>
     <div class="area"><span class="no">03</span><h3>Verkehrsrecht</h3>
-      <p>Unfallregulierung, Bußgeld, Fahrverbot und Führerschein.</p></div>
+      <p class="vk" data-p="heyn">Unfallregulierung, Bußgeld, Fahrverbot und Führerschein. <span class="todo">Text folgt</span></p>
+      <p class="vk" data-p="sauerwald" hidden>Unfallregulierung, Bußgeld, Fahrverbot und Führerschein. <span class="todo">Text folgt</span></p>
+      <div class="switch" role="tablist" aria-label="Ansprechpartner Verkehrsrecht">
+        <button type="button" role="tab" aria-selected="true" data-p="heyn">Frau Heyn-Kühn</button>
+        <button type="button" role="tab" aria-selected="false" data-p="sauerwald">Herr Sauerwald</button>
+      </div></div>
   </div>
 </div></section>
 
@@ -119,6 +124,6 @@
   </div>
 </footer>
 
-<script src="kontakt.js"></script>
+<script src="kontakt.js?v=2"></script>
 </body>
 </html>
