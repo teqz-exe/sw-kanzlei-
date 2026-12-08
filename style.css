@@ -213,6 +213,8 @@ footer a:hover{color:var(--cream)}
   .flow{display:flex;flex-direction:column}
   .flow > #kanzlei{order:1}
 }
-.reach{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
-.reach a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--gold);white-space:nowrap}
-@media (max-width:560px){ .reach .sep{display:block;height:6px;overflow:hidden;color:transparent} }
+.reach{margin-top:34px}
+.reach-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.reach-links a{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;background:var(--gold);color:var(--ink);text-decoration:none;font-size:.9rem;font-weight:600;white-space:nowrap;box-shadow:0 2px 8px rgba(168,105,11,.15)}
+.reach-links a:nth-child(2){background:#fff;border:1px solid var(--line);box-shadow:none}
+.reach-links svg{width:15px;height:15px;fill:currentColor;flex:none}
