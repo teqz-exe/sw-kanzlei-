@@ -6,8 +6,8 @@
   --gold-deep:#a8690b;   /* lesbares Gold für kleine Schrift auf Weiß */
   --cream:#ffebca;
   --cream-soft:#fff7ea;
-  --ink:#1d1d1b;
-  --muted:#5c5750;
+  --ink:#3b2504;       /* sehr dunkles Orange-Braun für Text */
+  --muted:#6e5228;
   --line:#f0e2c6;
   --serif:"Marcellus","Optima","Candara",Georgia,serif;
   --sans:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
@@ -50,8 +50,8 @@ h2{font-size:clamp(1.8rem,3.4vw,2.5rem);line-height:1.2;margin-bottom:22px}
 .center .rule{margin:22px auto 0}
 .btn{display:inline-block;background:var(--gold);color:var(--ink);text-decoration:none;padding:14px 30px;border-radius:40px;font-weight:600;font-size:.95rem;transition:background .2s}
 .btn:hover{background:#f5a823}
-.btn.ghost{background:transparent;border:1.5px solid var(--ink)}
-.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn.ghost{background:transparent;border:1.5px solid var(--gold-deep);color:var(--gold-deep)}
+.btn.ghost:hover{background:var(--gold-deep);color:#fff}
 
 /* ---------- Startbereich ---------- */
 .intro{padding:72px 0 0;text-align:center}
@@ -62,8 +62,8 @@ h2{font-size:clamp(1.8rem,3.4vw,2.5rem);line-height:1.2;margin-bottom:22px}
 .hero-photo{position:relative;margin-top:64px}
 .hero-photo:before{content:"";position:absolute;left:0;right:0;top:38%;bottom:0;background:var(--cream)}
 .hero-photo .wrap{position:relative}
-.hero-photo img{border-radius:6px;aspect-ratio:16/8;object-fit:cover;object-position:center 30%;width:100%;box-shadow:0 24px 50px rgba(120,80,10,.15)}
-.facts{position:relative;display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-radius:6px;box-shadow:0 12px 34px rgba(120,80,10,.12);margin:-46px 40px 0;overflow:hidden}
+.hero-photo img{border-radius:6px;aspect-ratio:16/8;object-fit:cover;object-position:center 30%;width:100%;box-shadow:0 24px 50px rgba(168,105,11,.15)}
+.facts{position:relative;display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-radius:6px;box-shadow:0 12px 34px rgba(168,105,11,.12);margin:-46px 40px 0;overflow:hidden}
 .facts div{padding:22px 26px;border-right:1px solid var(--line)}
 .facts div:last-child{border:0}
 .facts b{display:block;font-family:var(--serif);font-weight:normal;font-size:1.6rem;color:var(--gold-deep);line-height:1.2}
@@ -82,7 +82,7 @@ h2{font-size:clamp(1.8rem,3.4vw,2.5rem);line-height:1.2;margin-bottom:22px}
 .about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
 .about .photo{position:relative}
 .about .photo img{border-radius:6px}
-.about .badge{position:absolute;right:-22px;bottom:-22px;background:var(--gold);border-radius:50%;width:132px;height:132px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 10px 24px rgba(120,80,10,.2)}
+.about .badge{position:absolute;right:-22px;bottom:-22px;background:var(--gold);border-radius:50%;width:132px;height:132px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 10px 24px rgba(168,105,11,.2)}
 .about .badge b{font-family:var(--serif);font-weight:normal;font-size:2.4rem;line-height:1}
 .about .badge span{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase}
 .about p{color:var(--muted);margin-bottom:16px}
@@ -91,8 +91,8 @@ h2{font-size:clamp(1.8rem,3.4vw,2.5rem);line-height:1.2;margin-bottom:22px}
 /* ---------- Ansprechpartner ---------- */
 .team{background:var(--cream-soft)}
 .people{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:48px}
-.person{text-decoration:none;display:block;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 6px 20px rgba(120,80,10,.06);transition:transform .25s,box-shadow .25s}
-.person:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(120,80,10,.14)}
+.person{text-decoration:none;display:block;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 6px 20px rgba(168,105,11,.06);transition:transform .25s,box-shadow .25s}
+.person:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(168,105,11,.14)}
 .person img{aspect-ratio:4/3;object-fit:cover;object-position:center 25%;width:100%}
 .person div{padding:24px 28px 28px;border-top:4px solid var(--gold)}
 .person h3{font-size:1.55rem}
@@ -115,24 +115,24 @@ dt{color:var(--ink);font-weight:600}
 /* ---------- Profilseiten ---------- */
 .profile{background:linear-gradient(to bottom,#fff 0 140px,var(--cream-soft) 140px)}
 .profile .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:start}
-.profile .portrait img{border-radius:6px;box-shadow:0 24px 50px rgba(120,80,10,.15);aspect-ratio:4/5;object-fit:cover;object-position:62% center;width:100%}
+.profile .portrait img{border-radius:6px;box-shadow:0 24px 50px rgba(168,105,11,.15);aspect-ratio:4/5;object-fit:cover;object-position:62% center;width:100%}
 .profile h1{font-size:clamp(2.1rem,4.5vw,3rem);line-height:1.15}
 .profile .role{color:var(--gold-deep);margin:8px 0 26px;font-weight:600}
 .profile p{color:var(--muted);margin-bottom:16px}
 .profile ul{list-style:none;margin:10px 0 30px}
 .profile li{padding:10px 0 10px 26px;border-bottom:1px solid var(--line);position:relative}
 .profile li:before{content:"";position:absolute;left:0;top:19px;width:12px;height:12px;border-radius:50%;background:var(--gold)}
-.profile .card{border-top:4px solid var(--gold);box-shadow:0 6px 20px rgba(120,80,10,.06)}
+.profile .card{border-top:4px solid var(--gold);box-shadow:0 6px 20px rgba(168,105,11,.06)}
 .back{display:inline-block;margin-bottom:26px;color:var(--muted);text-decoration:none;font-size:.9rem}
 .back:hover{color:var(--ink)}
 
 /* ---------- Fuß ---------- */
-footer{background:var(--ink);color:#d8d2c6;font-size:.88rem}
+footer{background:var(--gold-deep);color:#fff;font-size:.88rem}
 footer .bands{height:16px;background:linear-gradient(to bottom,var(--cream) 0 40%,var(--gold) 40% 75%,#fff 75% 85%,var(--gold) 85%)}
 footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:30px;padding-bottom:30px}
 footer .serif{font-size:1.15rem;color:#fff}
 footer a{margin-left:22px;text-decoration:none}
-footer a:hover{color:var(--gold)}
+footer a:hover{color:var(--cream)}
 
 @media (max-width:900px){
   .areas{grid-template-columns:1fr 1fr}
@@ -149,3 +149,10 @@ footer a:hover{color:var(--gold)}
   nav.main a{font-size:.72rem;letter-spacing:.12em}
   footer a{margin:0 18px 0 0}
 }
+
+/* ---------- Werdegang ---------- */
+.timeline{list-style:none;margin:10px 0 30px;border-left:2px solid var(--gold);padding-left:0}
+.profile .timeline li{padding:0 0 18px 24px;border:0;position:relative}
+.profile .timeline li:before{left:-8px;top:6px;width:14px;height:14px;background:#fff;border:3px solid var(--gold)}
+.timeline b{display:block;font-family:var(--serif);font-weight:normal;color:var(--gold-deep);font-size:1.05rem}
+.timeline span{color:var(--muted)}
