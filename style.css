@@ -83,7 +83,7 @@ h2{font-size:clamp(1.8rem,3.4vw,2.5rem);line-height:1.2;margin-bottom:22px}
 .about .photo{position:relative}
 .about .photo img{border-radius:6px}
 .about .badge{position:absolute;right:-22px;bottom:-22px;background:var(--gold);border-radius:50%;width:132px;height:132px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 10px 24px rgba(168,105,11,.2)}
-.about .badge b{font-family:var(--serif);font-weight:normal;font-size:2.4rem;line-height:1}
+.about .badge b{font-family:var(--serif);font-weight:normal;font-size:2.1rem;line-height:1}
 .about .badge span{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase}
 .about p{color:var(--muted);margin-bottom:16px}
 .quote{font-family:var(--serif);font-size:1.3rem;color:var(--ink)!important;border-left:3px solid var(--gold);padding-left:20px;margin-top:26px}
