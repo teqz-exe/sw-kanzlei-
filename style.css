@@ -156,3 +156,8 @@ footer a:hover{color:var(--cream)}
 .profile .timeline li:before{left:-8px;top:6px;width:14px;height:14px;background:#fff;border:3px solid var(--gold)}
 .timeline b{display:block;font-family:var(--serif);font-weight:normal;color:var(--gold-deep);font-size:1.05rem}
 .timeline span{color:var(--muted)}
+
+/* Kontaktkarte unter dem Porträt */
+.portrait .contact-card{margin-top:28px;border-top:4px solid var(--gold);box-shadow:0 6px 20px rgba(168,105,11,.08)}
+.contact-card .hint{font-size:.9rem;margin:16px 0 18px;color:var(--muted)}
+.profile .portrait img.mood{margin-top:28px;border-radius:6px;aspect-ratio:2/1;object-fit:cover;width:100%;box-shadow:none}
