@@ -162,3 +162,20 @@ footer a:hover{color:var(--cream)}
 .contact-card .hint{font-size:.9rem;margin:16px 0 18px;color:var(--muted)}
 .profile .portrait img.mood{margin-top:28px;border-radius:6px;aspect-ratio:2/1;object-fit:cover;width:100%;box-shadow:none}
 
+
+/* Auswahlfenster "Termin vereinbaren" */
+.sheet{border:0;padding:22px;border-radius:14px;width:min(380px,calc(100% - 32px));margin:auto;background:#fff;color:var(--ink);box-shadow:0 30px 70px rgba(59,37,4,.3)}
+.sheet::backdrop{background:rgba(59,37,4,.45)}
+.sheet-title{font-family:var(--serif);font-size:1.4rem;text-align:center}
+.sheet-sub{text-align:center;color:var(--muted);font-size:.9rem;margin:2px 0 16px}
+.sheet-opt{display:flex;align-items:center;gap:14px;text-decoration:none;padding:14px 16px;border-radius:10px;background:var(--cream-soft);border:1px solid var(--line);margin-bottom:10px}
+.sheet-opt:hover{background:var(--cream);border-color:var(--gold)}
+.sheet-opt .ico{width:40px;height:40px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex:none}
+.sheet-opt b{display:block;font-weight:600}
+.sheet-opt small{color:var(--muted);font-size:.85rem}
+.sheet-cancel{width:100%;font:inherit;font-weight:600;padding:12px;border-radius:10px;border:0;background:transparent;color:var(--gold-deep);cursor:pointer;margin-top:4px}
+@media (max-width:560px){
+  .sheet{margin:auto auto 16px;width:calc(100% - 24px)}
+  .sheet[open]{animation:up .25s ease-out}
+  @keyframes up{from{transform:translateY(40px);opacity:0}}
+}

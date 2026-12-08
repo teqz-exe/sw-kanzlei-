@@ -1,0 +1,21 @@
+/* "Termin vereinbaren": Auswahlfenster mit Anrufen / E-Mail (wie ein Aktionsmenü) */
+(function(){
+  var TEL='+493621700777', TEL_TXT='03621 – 70 07 77', MAIL='info@sauerwald-heyn.de';
+  var d=document.createElement('dialog');
+  d.className='sheet';
+  d.innerHTML=
+    '<p class="sheet-title">Termin vereinbaren</p>'+
+    '<p class="sheet-sub">Unser Sekretariat freut sich auf Ihre Anfrage.</p>'+
+    '<a class="sheet-opt" href="tel:'+TEL+'"><span class="ico">✆</span><span><b>Anrufen</b><small>'+TEL_TXT+'</small></span></a>'+
+    '<a class="sheet-opt" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Terminanfrage')+'"><span class="ico">✉</span><span><b>E-Mail schreiben</b><small>'+MAIL+'</small></span></a>'+
+    '<button class="sheet-cancel" type="button">Abbrechen</button>';
+  document.body.appendChild(d);
+  d.querySelector('.sheet-cancel').onclick=function(){d.close()};
+  d.addEventListener('click',function(e){if(e.target===d)d.close()}); /* Klick daneben schließt */
+  document.querySelectorAll('[data-termin]').forEach(function(b){
+    b.addEventListener('click',function(e){
+      if(typeof d.showModal!=='function')return; /* sehr alte Browser: normaler Link */
+      e.preventDefault();d.showModal();
+    });
+  });
+})();
