@@ -226,3 +226,52 @@ footer a:hover{color:var(--cream)}
 }
 @media (max-width:560px){ .reach-links a{font-size:min(.74rem,3.3vw);padding:8px 10px} }
 @media (max-width:359px){ .reach-links svg{display:none} }
+
+/* =========================================================
+   Typografie – einheitliche Stufenleiter (überschreibt oben)
+   xl  Seitenüberschrift   l  Abschnitt   m  Karten/Zitat
+   b   Fließtext (17px)    s  Kleintext   + Label (Großbuchstaben)
+   ========================================================= */
+:root{
+  --t-xl:clamp(2rem,4.5vw,3rem);
+  --t-l:clamp(1.75rem,3.4vw,2.4rem);
+  --t-m:1.35rem;
+  --t-b:1.0625rem;
+  --t-s:.88rem;
+  --t-label:.78rem;
+  --lh:1.7;
+  --lh-head:1.2;
+}
+body{line-height:var(--lh)}
+h1,h2,h3{line-height:var(--lh-head)}
+
+/* xl */
+.intro h1,.profile h1,.legal h1{font-size:var(--t-xl);line-height:var(--lh-head)}
+/* l */
+h2,.area .no,.about .badge b{font-size:var(--t-l)}
+.legal h2{font-size:var(--t-m)}
+/* m */
+.area h3,.person h3,.card h3,.quote,.facts b,.sheet-title,footer .serif{font-size:var(--t-m);line-height:1.3}
+/* b */
+.lead,.area p,.person p,.card p,.card dl,.about p,.profile p,.legal p,.legal li,
+.timeline span,.timeline b,.profile li,.sheet-opt b{font-size:var(--t-b);line-height:var(--lh)}
+.timeline b{font-size:var(--t-b)}
+/* s */
+.btn,nav.main a,.area .tag,.switch button,.profile .members li,.person .more,.back,
+footer,.facts span,.contact-card .hint,.sheet-sub,.sheet-opt small,.reach-links a{font-size:var(--t-s)}
+.facts span{line-height:var(--lh)}
+/* Label */
+.eyebrow,.about .badge span{font-size:var(--t-label)}
+.eyebrow{margin-bottom:12px}
+
+/* Abstände zwischen Textblöcken vereinheitlichen */
+.about p,.profile p{margin-bottom:16px}
+.profile .role{margin:8px 0 24px;font-size:var(--t-b)}
+.quote,.profile .quote{margin:24px 0 16px}
+
+@media (max-width:560px){
+  nav.main a{font-size:.72rem}
+  .reach-links a{font-size:min(var(--t-s),3.3vw)}
+}
+.about .quote,.profile .quote{font-size:var(--t-m);line-height:1.4}
+.about .eyebrow,.profile .eyebrow,.card .eyebrow,.legal .eyebrow{font-size:var(--t-label);line-height:var(--lh)}
